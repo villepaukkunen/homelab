@@ -25,7 +25,7 @@ spec:
         storage: longhorn
       containers:
         - name: mollysocket
-          image: ghcr.io/mollyim/mollysocket:1.7.1@sha256:8a32df68d9e6f3f2f379747bd598f1a9a488f4b257dfd0d10f63ed44320fcd6e
+          image: ghcr.io/mollyim/mollysocket:1.7.1@sha256:981345bffca6aa53955941bebcbcb080fba8a0bc72dc8ff725a01e1fd62f29c9
           imagePullPolicy: IfNotPresent
           securityContext:
             allowPrivilegeEscalation: false
