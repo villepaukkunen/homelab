@@ -119,6 +119,7 @@
         "docker.io/kubevip/kube-vip-cloud-provider",
         "node-feature-discovery",
         "rancher/system-upgrade-controller",
+        "docker.io/timescale/timescaledb-ha",
         "docker.io/traefik",
         "docker.io/vaultwarden/server"
       ],
