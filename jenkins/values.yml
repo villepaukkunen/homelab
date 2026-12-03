@@ -12,7 +12,8 @@ controller:
       dark-theme: |
         appearance:
           themeManager:
-            theme: "darkSystem"
+            theme:
+              dark: "dark"
       credentials: |
         credentials:
           system:
