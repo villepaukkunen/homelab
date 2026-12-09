@@ -112,6 +112,7 @@
         "cert-manager",
         "cloudnative-pg",
         "docker.io/bentopdfteam/bentopdf-simple",
+        "docker.io/crowdsecurity/crowdsec",
         "docker.io/flaresolverr/flaresolverr",
         "docker.io/gotify/server",
         "docker.io/altran1502/*",
