@@ -204,7 +204,7 @@ additionalAgents:
     customJenkinsLabels: hugo
     image:
       repository: docker.io/villepaukkunen/inbound-agent
-      tag: 3396.ve02b_5cde31b_2-5-jdk25@sha256:eabd3443d6c187fa75c1989376ebd309bd7385de66523a3d0cfbeafe09895286
+      tag: 3396.ve02b_5cde31b_2-6-jdk25@sha256:676065e15d09a58a7de630f388f1dace08976a76276b9c4f1e81cef7c5d61a24
 
 persistence:
   enabled: true
