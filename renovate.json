@@ -47,11 +47,18 @@
       "matchPackageNames": [
         "docker.io/jellyfin/jellyfin",
         "jenkins",
-        "portainer",
         "traefik"
       ],
       "matchUpdateTypes": ["minor"],
       "minimumReleaseAge": "1 days"
+    },
+    {
+      "matchPackageNames": [
+        "portainer"
+      ],
+      "matchUpdateTypes": ["minor"],
+      "minimumReleaseAge": "1 days",
+      "automerge": true
     },
     {
       "matchPackageNames": ["longhorn"],
