@@ -5,4 +5,4 @@ metadata:
 spec:
   images:
     - major: 18
-      image: docker.io/timescale/timescaledb-ha:pg18.7-ts2.32.2@sha256:9bf9d1fa226a576b2885fd5e930a24094f90f48d3123a240cdcfb6fc4f752739
+      image: docker.io/timescale/timescaledb-ha:pg18.7-ts2.32.3@sha256:861802f3d46d81490052e5a5f01be902ea4a276e90e7644164b13338483120b2
