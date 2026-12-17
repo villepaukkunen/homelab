@@ -72,6 +72,12 @@
       "automerge": true
     },
     {
+      "matchPackageNames": ["cloudflare/cloudflared"],
+      "matchUpdateTypes": ["major", "minor", "patch"],
+      "minimumReleaseAge": "1 days",
+      "automerge": true
+    },
+    {
       "matchPackageNames": [
         "authentik",
         "cert-manager",
