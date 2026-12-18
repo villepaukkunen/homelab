@@ -35,3 +35,6 @@ spec:
       - "timescaledb"
     parameters:
       timescaledb.license: "timescale"
+      timescaledb.max_tuples_decompressed_per_dml_transaction: 100000
+      max_locks_per_transaction: 4096
+      timescaledb.telemetry_level: "off"
