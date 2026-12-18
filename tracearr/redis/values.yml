@@ -6,6 +6,9 @@ auth:
   existingSecret: "tracearr-redis-credentials"
   existingSecretPasswordKey: "password"
 
+extraConfig: |
+  maxmemory-policy noeviction
+
 persistence:
   existingClaim: redis
 
