@@ -13,6 +13,7 @@ deployment:
 
 core:
   strictTLSOptions: true
+  strictHTTPServersTransport: true
 
 experimental:
   plugins:
