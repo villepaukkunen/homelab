@@ -39,7 +39,7 @@ volumes:
     type: secret
 
 log:
-  level: "INFO"
+  level: DEBUG
 
 global:
   checkNewVersion: false
