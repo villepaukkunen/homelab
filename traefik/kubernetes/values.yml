@@ -1,10 +1,5 @@
-global:
-  checkNewVersion: false
-  sendAnonymousUsage: false
-
 additionalArguments:
   - "--serversTransport.insecureSkipVerify=true"
-  - "--log.level=INFO"
 
 deployment:
   enabled: true
@@ -45,6 +40,13 @@ volumes:
   - name: lapi-key
     mountPath: /lapi-key
     type: secret
+
+log:
+  level: "INFO"
+
+global:
+  checkNewVersion: false
+  sendAnonymousUsage: false
 
 serversTransport:
   minVersion: VersionTLS13
