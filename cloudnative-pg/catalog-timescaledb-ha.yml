@@ -1,8 +1,0 @@
-apiVersion: postgresql.cnpg.io/v1
-kind: ClusterImageCatalog
-metadata:
-  name: timescaledb-ha
-spec:
-  images:
-    - major: 18
-      image: docker.io/timescale/timescaledb-ha:pg18.7-ts2.32.3@sha256:b565ea08168412e8bfce96be1a3350d4a9c90ff74e4cc109bccc69c7e6062028
