@@ -179,6 +179,14 @@ ports:
         - "2a06:98c0::/29"
         - "2c0f:f248::/32"
 
+tlsOptions:
+  default:
+    minVersion: VersionTLS13
+    curvePreferences:
+      - X25519MLKEM768
+      - SecP256r1MLKEM768
+      - SecP384r1MLKEM1024
+
 service:
   enabled: true
   spec:
