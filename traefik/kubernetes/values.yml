@@ -46,6 +46,21 @@ volumes:
     mountPath: /lapi-key
     type: secret
 
+serversTransport:
+  minVersion: VersionTLS13
+  curvePreferences:
+    - X25519MLKEM768
+    - SecP256r1MLKEM768
+    - SecP384r1MLKEM1024
+
+tcpServersTransport:
+  tls:
+    minVersion: VersionTLS13
+    curvePreferences:
+      - X25519MLKEM768
+      - SecP256r1MLKEM768
+      - SecP384r1MLKEM1024
+
 ports:
   web:
     http:
