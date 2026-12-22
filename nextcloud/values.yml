@@ -99,8 +99,8 @@ mariadb:
       log-error=/opt/bitnami/mariadb/logs/mysqld.log
       character-set-server=UTF8
       collation-server=utf8_general_ci
-      slow_query_log=0
-      long_query_time=10.0
+      slow_query_log=ON
+      long_query_time=2
       binlog_expire_logs_seconds=2592000
       {{- if .Values.tls.enabled }}
       ssl_cert=/opt/bitnami/mariadb/certs/tls.crt
@@ -123,6 +123,8 @@ mariadb:
       encrypt_binlog={{ .Values.tde.encryptBINLOG }}
       aria_encrypt_tables={{ .Values.tde.ariaEncryptTables }}
       {{- end }}
+      tmp_table_size=64M
+      innodb_log_file_size=256M
 
       [client]
       port=3306
