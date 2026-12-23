@@ -4,7 +4,7 @@ kind: DaemonSet
 metadata:
   labels:
     app.kubernetes.io/name: kube-vip-ds
-    app.kubernetes.io/version: v1.3.2
+    app.kubernetes.io/version: v1.3.3
   name: kube-vip-ds
   namespace: kube-system
 spec:
@@ -15,7 +15,7 @@ spec:
     metadata:
       labels:
         app.kubernetes.io/name: kube-vip-ds
-        app.kubernetes.io/version: v1.3.2
+        app.kubernetes.io/version: v1.3.3
     spec:
       affinity:
         nodeAffinity:
