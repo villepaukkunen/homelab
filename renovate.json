@@ -127,6 +127,7 @@
         "docker.io/bentopdfteam/bentopdf-simple",
         "docker.io/crowdsecurity/crowdsec",
         "docker.io/flaresolverr/flaresolverr",
+        "qmcgaw/gluetun",
         "docker.io/gotify/server",
         "docker.io/altran1502/*",
         "docker.io/plndr/kube-vip",
