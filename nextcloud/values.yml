@@ -123,8 +123,8 @@ mariadb:
       encrypt_binlog={{ .Values.tde.encryptBINLOG }}
       aria_encrypt_tables={{ .Values.tde.ariaEncryptTables }}
       {{- end }}
-      tmp_table_size=64M
-      max_heap_table_size=64M
+      tmp_table_size=128M
+      max_heap_table_size=128M
       innodb_log_file_size=256M
 
       [client]
